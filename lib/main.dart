@@ -2,9 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:hive/hive.dart';
 
 import 'package:hive_flutter/hive_flutter.dart';
+import 'package:hive_notes_app/screens/home_screen.dart';
 
-import 'notes_hive_app_13_9/data/note_model.dart';
-import 'notes_hive_app_13_9/screens/home_screen.dart';
+import 'data/note_model.dart';
+
 
 
 
